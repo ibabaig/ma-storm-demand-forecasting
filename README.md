@@ -28,7 +28,7 @@ Two further models add temperature, holidays and three years of training data. O
 | Improved, using a simulated weather forecast | 4.0% | 4.6% |
 | Repeat yesterday's demand | 6.2% | 6.4% |
 
-The biggest remaining weakness is heavy snow, where the improved model is no better than repeating yesterday. [`docs/MODEL_DECISIONS.md`](docs/MODEL_DECISIONS.md) gives the reason for each choice, the daily model's results and the limits.
+The biggest remaining weakness is heavy snow, where both improved models do no better than repeating yesterday, and do worse when the weather is itself a forecast. [`docs/MODEL_DECISIONS.md`](docs/MODEL_DECISIONS.md) gives the reason for each choice, the daily model's results and the limits.
 
 ## What was wrong
 

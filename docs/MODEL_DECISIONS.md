@@ -29,7 +29,7 @@ This winter (1 December 2025 to 22 March 2026) was not used to make any choice. 
 
 ## What the models still do badly
 
-- **Heavy snow.** On the five days with 4 inches or more, the hourly error is 5.9%, no better than repeating yesterday (5.8%). Forecasts run 4.5% too high and the range covers 73% of hours, not 90%. The two worst snow days were 26 January and 23 February 2026.
+- **Heavy snow.** On the five days with 4 inches or more, the hourly error is 5.9%, no better than repeating yesterday (5.8%). Forecasts run 4.5% too high and the range covers 73% of hours, not 90%. With a simulated weather forecast the error is 7.0%, worse than repeating yesterday. The daily model is also worse on these days: 4.0% with actual weather and 4.8% with a simulated forecast, against 3.5%. The two worst snow days were 26 January and 23 February 2026.
 - **Ranges are too narrow in storms**, and more so when the weather itself is a forecast.
 - **Extreme cold** is forecast about 4% too high.
 - Five snow days and ten extreme-cold days are too few to be precise about either.

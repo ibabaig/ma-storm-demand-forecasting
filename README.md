@@ -45,6 +45,11 @@ The first run downloads about 40 MB. To run the tests: `python -m pytest`.
 | 1. Download hourly demand | `pipeline/fetch_demand.py` | `data/ma_total_hourly.csv`, `data/ma_subregion_clean.csv` |
 | 2. Label storm hours | `pipeline/build_storms.py` | `data/ma_storm_windows.csv`, `data/ma_demand_with_storms.csv` |
 | 3. Fit and test the storm model | `models/bayesian_storm_model.R` | `data/ma_test_predictions.csv`, `results/`, `plots/` |
+| 4. Prepare chart data | `charts/prepare_data.py` | `tableau/data/` |
+| 5. Draw charts | `charts/make_charts.py` | `plots/01` to `plots/06` |
+| 6. Build the Tableau workbook | `tableau/build_workbook.py` | `tableau/ma_storm_demand.twbx` |
+
+[`docs/CHARTS.md`](docs/CHARTS.md) explains what each chart shows, why it was designed that way, and what it corrects.
 
 ## Limits
 

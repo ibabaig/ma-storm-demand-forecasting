@@ -11,10 +11,13 @@ STEPS = [
     ("Download hourly demand", [sys.executable, "pipeline/fetch_demand.py"]),
     ("Label storm hours", [sys.executable, "pipeline/build_storms.py"]),
     ("Fit the Bayesian storm model", ["Rscript", "models/bayesian_storm_model.R"]),
+    ("Prepare chart and dashboard data", [sys.executable, "charts/prepare_data.py"]),
+    ("Draw charts", [sys.executable, "charts/make_charts.py"]),
+    ("Build Tableau workbook", [sys.executable, "tableau/build_workbook.py"]),
 ]
 
 for number, (title, command) in enumerate(STEPS, 1):
     print(f"\n=== {number}/{len(STEPS)} {title} ===", flush=True)
     if subprocess.run(command, cwd=ROOT).returncode != 0:
         sys.exit(f"Step {number} failed: {title}")
-print("\nDone. Tables are in results/ and charts are in plots/.")
+print("\nDone. Tables are in results/, charts in plots/ and the Tableau workbook in tableau/.")

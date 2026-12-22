@@ -11,6 +11,7 @@ STEPS = [
     ("Download hourly demand", [sys.executable, "pipeline/fetch_demand.py"]),
     ("Label storm hours", [sys.executable, "pipeline/build_storms.py"]),
     ("Fit the Bayesian storm model", ["Rscript", "models/bayesian_storm_model.R"]),
+    ("Check the choice of storm types", [sys.executable, "checks/storm_types_check.py"]),
     ("Prepare chart and dashboard data", [sys.executable, "charts/prepare_data.py"]),
     ("Draw charts", [sys.executable, "charts/make_charts.py"]),
     ("Build Tableau workbook", [sys.executable, "tableau/build_workbook.py"]),

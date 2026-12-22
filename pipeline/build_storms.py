@@ -12,7 +12,9 @@ documented rebuild, not a copy:
 2. Sort each event type into Snow, Ice_Mix, Cold or Wind, with a severity from 1 to 3.
 3. Join events that overlap or are less than 6 hours apart into one storm window,
    because one storm is reported separately by many counties.
-4. An hour is a storm hour if any part of it falls inside a window.
+4. An hour is a storm hour if any part of it falls inside a window. Demand is only
+   known per hour, and this keeps short storms that never fill a whole hour. It adds
+   at most part of one hour at each end of a window.
 
 Writes data/ma_storm_windows.csv and data/ma_demand_with_storms.csv.
 """
@@ -46,7 +48,7 @@ EVENT_TYPES = {
     "High Wind": ("Wind", 2),
 }
 # A window with several kinds of event is named after the first one in this list.
-CATEGORY_ORDER = ["Snow", "Ice_Mix", "Cold", "Wind"]
+CATEGORY_ORDER = ["Snow", "Ice_Mix", "Cold", "Wind", "Other"]  # Other: checks/ only
 
 
 def fetch_events(years: range) -> pd.DataFrame:
@@ -79,10 +81,10 @@ def to_utc(times: pd.Series, zones: pd.Series) -> pd.Series:
     return (local - pd.to_timedelta(offset, unit="h")).dt.tz_localize("UTC")
 
 
-def select_events(raw: pd.DataFrame) -> pd.DataFrame:
+def select_events(raw: pd.DataFrame, event_types: dict = EVENT_TYPES) -> pd.DataFrame:
     """Keep winter-type Massachusetts events in the study period, with category, severity and gust."""
-    ma = raw[(raw["STATE"] == "MASSACHUSETTS") & raw["EVENT_TYPE"].isin(EVENT_TYPES)]
-    kinds = ma["EVENT_TYPE"].map(EVENT_TYPES)
+    ma = raw[(raw["STATE"] == "MASSACHUSETTS") & raw["EVENT_TYPE"].isin(event_types)]
+    kinds = ma["EVENT_TYPE"].map(event_types)
     events = pd.DataFrame({
         "begin_utc": to_utc(ma["BEGIN_DATE_TIME"], ma["CZ_TIMEZONE"]),
         "end_utc": to_utc(ma["END_DATE_TIME"], ma["CZ_TIMEZONE"]),

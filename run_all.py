@@ -12,6 +12,7 @@ STEPS = [
     ("Label storm hours", [sys.executable, "pipeline/build_storms.py"]),
     ("Fit the Bayesian storm model", ["Rscript", "models/bayesian_storm_model.R"]),
     ("Check the choice of storm types", [sys.executable, "checks/storm_types_check.py"]),
+    ("Fit and score the improved models", [sys.executable, "models/run_improved_models.py"]),
 ]
 
 for number, (title, command) in enumerate(STEPS, 1):

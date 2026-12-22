@@ -18,6 +18,18 @@ The corrected model halves the original's error and no longer runs low in storms
 
 Error is the mean absolute percentage error. "Average miss" is forecast minus actual, so a negative number means the forecasts were too low. Full tables are in [`results/`](results).
 
+### Improved models
+
+Two further models add temperature, holidays and three years of training data. On the same winter:
+
+| Hourly model | Error, all hours | Error, storm hours |
+|---|---|---|
+| Improved, using the weather that happened | 3.4% | 3.8% |
+| Improved, using a simulated weather forecast | 4.0% | 4.6% |
+| Repeat yesterday's demand | 6.2% | 6.4% |
+
+The biggest remaining weakness is heavy snow, where the improved model is no better than repeating yesterday. [`docs/MODEL_DECISIONS.md`](docs/MODEL_DECISIONS.md) gives the reason for each choice, the daily model's results and the limits.
+
 ## What was wrong
 
 **The scaling mistake.** The model describes yesterday's and last week's demand as "above or below average". The original worked out that average separately for the test winter, so a cold, high-demand winter looked ordinary and forecasts came out too low. The average now comes from the training data only.
@@ -46,6 +58,7 @@ The first run downloads about 40 MB. To run the tests: `python -m pytest`.
 | 2. Label storm hours | `pipeline/build_storms.py` | `data/ma_storm_windows.csv`, `data/ma_demand_with_storms.csv` |
 | 3. Fit and test the storm model | `models/bayesian_storm_model.R` | `data/ma_test_predictions.csv`, `results/`, `plots/` |
 | 4. Check the choice of storm types | `checks/storm_types_check.py` | `results/storm_types_check.csv` |
+| 5. Fit and score the improved models | `models/run_improved_models.py` | `results/improved_models/` |
 
 ## Limits
 

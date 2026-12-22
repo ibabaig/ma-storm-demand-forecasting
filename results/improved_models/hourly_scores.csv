@@ -1,0 +1,289 @@
+model,fold,subset,n,MAPE_pct,bias_pct,RMSE_MWh,cover90_pct,width90_MWh,winkler90_MWh
+baseline: yesterday,winter 2023-24,all,2711.0,5.525,0.031,435.778,,,
+baseline: yesterday,winter 2023-24,ordinary,2423.0,5.381,0.292,420.799,,,
+baseline: yesterday,winter 2023-24,severe weather,288.0,6.733,-2.17,545.756,,,
+baseline: yesterday,winter 2023-24,snow storm,48.0,7.164,-5.617,665.369,,,
+baseline: yesterday,winter 2023-24,wind storm,240.0,6.647,-1.433,518.533,,,
+baseline: last week,winter 2023-24,all,2711.0,7.868,0.407,604.082,,,
+baseline: last week,winter 2023-24,ordinary,2423.0,7.975,0.607,612.904,,,
+baseline: last week,winter 2023-24,severe weather,288.0,6.97,-1.282,524.009,,,
+baseline: last week,winter 2023-24,snow storm,48.0,8.675,-5.642,668.916,,,
+baseline: last week,winter 2023-24,wind storm,240.0,6.629,-0.35,489.911,,,
+baseline: yesterday,winter 2024-25,all,2687.0,5.745,0.091,479.807,,,
+baseline: yesterday,winter 2024-25,ordinary,2111.0,5.652,0.337,473.911,,,
+baseline: yesterday,winter 2024-25,severe weather,576.0,6.085,-0.778,500.82,,,
+baseline: yesterday,winter 2024-25,snow storm,96.0,8.025,-2.148,621.002,,,
+baseline: yesterday,winter 2024-25,wind storm,408.0,5.614,0.516,456.341,,,
+baseline: yesterday,winter 2024-25,extreme cold,72.0,6.166,-5.457,558.847,,,
+baseline: last week,winter 2024-25,all,2687.0,9.414,0.357,759.485,,,
+baseline: last week,winter 2024-25,ordinary,2111.0,9.568,0.951,752.852,,,
+baseline: last week,winter 2024-25,severe weather,576.0,8.846,-1.738,783.314,,,
+baseline: last week,winter 2024-25,snow storm,96.0,9.472,0.298,736.208,,,
+baseline: last week,winter 2024-25,wind storm,408.0,8.227,-0.152,756.371,,,
+baseline: last week,winter 2024-25,extreme cold,72.0,11.519,-11.611,971.643,,,
+baseline: yesterday,winter 2025-26,all,2687.0,6.247,0.029,538.432,,,
+baseline: yesterday,winter 2025-26,ordinary,2111.0,6.21,0.527,534.972,,,
+baseline: yesterday,winter 2025-26,severe weather,576.0,6.384,-1.703,550.927,,,
+baseline: yesterday,winter 2025-26,snow storm,120.0,5.813,0.818,543.776,,,
+baseline: yesterday,winter 2025-26,wind storm,288.0,6.721,-1.331,530.597,,,
+baseline: yesterday,winter 2025-26,extreme cold,240.0,5.966,-3.369,577.337,,,
+baseline: yesterday,winter 2025-26,NOAA storm hours,400.0,6.395,-1.775,572.076,,,
+baseline: last week,winter 2025-26,all,2687.0,8.944,-0.057,752.306,,,
+baseline: last week,winter 2025-26,ordinary,2111.0,8.85,0.955,729.846,,,
+baseline: last week,winter 2025-26,severe weather,576.0,9.288,-3.576,829.438,,,
+baseline: last week,winter 2025-26,snow storm,120.0,10.35,-7.367,955.831,,,
+baseline: last week,winter 2025-26,wind storm,288.0,8.825,1.29,743.562,,,
+baseline: last week,winter 2025-26,extreme cold,240.0,9.699,-7.18,936.858,,,
+baseline: last week,winter 2025-26,NOAA storm hours,400.0,8.425,-3.777,753.376,,,
+"original, scaling mistake",winter 2023-24,all,2711.0,7.68,-4.949,579.147,78.458,1464.54,2890.847
+"original, scaling mistake",winter 2023-24,ordinary,2423.0,6.889,-3.886,509.103,82.749,1476.031,2357.45
+"original, scaling mistake",winter 2023-24,severe weather,288.0,14.334,-13.897,988.288,42.361,1367.862,7378.418
+"original, scaling mistake",winter 2023-24,snow storm,48.0,8.86,-8.444,727.801,79.167,1563.333,3329.294
+"original, scaling mistake",winter 2023-24,wind storm,240.0,15.429,-15.062,1032.53,35.0,1328.767,8188.243
+"original, scaling fixed",winter 2023-24,all,2711.0,5.251,-1.378,418.728,92.069,1518.822,1881.764
+"original, scaling fixed",winter 2023-24,ordinary,2423.0,4.709,-0.421,364.999,95.46,1529.011,1677.786
+"original, scaling fixed",winter 2023-24,severe weather,288.0,9.812,-9.431,727.736,63.542,1433.096,3597.875
+"original, scaling fixed",winter 2023-24,snow storm,48.0,6.051,-4.303,564.093,89.583,1582.942,2344.059
+"original, scaling fixed",winter 2023-24,wind storm,240.0,10.564,-10.527,756.227,58.333,1403.126,3848.638
++ 3 years of training,winter 2023-24,all,2711.0,4.825,-0.532,374.951,96.016,1620.012,1746.816
++ 3 years of training,winter 2023-24,ordinary,2423.0,4.704,-0.285,364.335,96.327,1623.089,1735.967
++ 3 years of training,winter 2023-24,severe weather,288.0,5.844,-2.609,454.548,93.403,1594.122,1838.092
++ 3 years of training,winter 2023-24,snow storm,48.0,5.996,-1.708,494.104,93.75,1710.952,2100.555
++ 3 years of training,winter 2023-24,wind storm,240.0,5.813,-2.801,446.216,93.333,1570.756,1785.599
+"+ day-type shapes, recent level",winter 2023-24,all,2711.0,4.067,-0.297,338.859,95.278,1360.732,1593.125
+"+ day-type shapes, recent level",winter 2023-24,ordinary,2423.0,3.955,-0.077,326.75,95.708,1363.426,1563.047
+"+ day-type shapes, recent level",winter 2023-24,severe weather,288.0,5.005,-2.149,427.36,91.667,1338.066,1846.183
+"+ day-type shapes, recent level",winter 2023-24,snow storm,48.0,6.854,-6.354,636.672,77.083,1364.152,3151.895
+"+ day-type shapes, recent level",winter 2023-24,wind storm,240.0,4.635,-1.251,371.609,94.583,1332.849,1585.041
+"+ temperature, snow, wind",winter 2023-24,all,2711.0,3.083,-0.707,260.868,92.18,947.881,1213.521
+"+ temperature, snow, wind",winter 2023-24,ordinary,2423.0,3.105,-0.647,262.448,91.787,948.018,1215.259
+"+ temperature, snow, wind",winter 2023-24,severe weather,288.0,2.896,-1.209,247.173,95.486,946.725,1198.897
+"+ temperature, snow, wind",winter 2023-24,snow storm,48.0,2.979,-1.842,308.381,89.583,1005.532,1577.754
+"+ temperature, snow, wind",winter 2023-24,wind storm,240.0,2.879,-1.074,233.009,96.667,934.964,1123.125
+"+ deep cold, dull days, season",winter 2023-24,all,2711.0,2.916,-1.224,233.458,92.18,835.619,1030.252
+"+ deep cold, dull days, season",winter 2023-24,ordinary,2423.0,2.837,-1.162,225.938,92.654,835.761,1005.491
+"+ deep cold, dull days, season",winter 2023-24,severe weather,288.0,3.582,-1.746,289.081,88.194,834.423,1238.573
+"+ deep cold, dull days, season",winter 2023-24,snow storm,48.0,3.267,-2.535,301.947,89.583,884.593,1467.241
+"+ deep cold, dull days, season",winter 2023-24,wind storm,240.0,3.645,-1.578,286.438,87.917,824.389,1192.84
++ lag effect by time of day,winter 2023-24,all,2711.0,2.887,-1.141,230.844,91.811,830.022,1020.929
++ lag effect by time of day,winter 2023-24,ordinary,2423.0,2.812,-1.076,223.504,92.324,830.164,996.585
++ lag effect by time of day,winter 2023-24,severe weather,288.0,3.52,-1.693,285.21,87.5,828.832,1225.747
++ lag effect by time of day,winter 2023-24,snow storm,48.0,3.173,-2.48,293.696,89.583,876.604,1431.657
++ lag effect by time of day,winter 2023-24,wind storm,240.0,3.589,-1.525,283.483,87.083,819.277,1184.565
++ range by hour (chosen),winter 2023-24,all,2711.0,2.873,-1.062,231.462,92.696,827.815,962.867
++ range by hour (chosen),winter 2023-24,ordinary,2423.0,2.799,-0.986,224.367,93.397,828.438,944.852
++ range by hour (chosen),winter 2023-24,severe weather,288.0,3.499,-1.707,284.226,86.806,822.572,1114.427
++ range by hour (chosen),winter 2023-24,snow storm,48.0,3.295,-2.644,304.398,91.667,869.715,1189.53
++ range by hour (chosen),winter 2023-24,wind storm,240.0,3.54,-1.507,280.018,85.833,813.143,1099.406
+"chosen, simulated weather forecast",winter 2023-24,all,2711.0,3.237,-1.084,258.411,89.613,828.767,1047.6
+"chosen, simulated weather forecast",winter 2023-24,ordinary,2423.0,3.165,-0.992,251.765,90.367,829.315,1021.779
+"chosen, simulated weather forecast",winter 2023-24,severe weather,288.0,3.847,-1.864,308.19,83.264,824.157,1264.838
+"chosen, simulated weather forecast",winter 2023-24,snow storm,48.0,3.67,-2.477,328.256,85.833,874.195,1312.861
+"chosen, simulated weather forecast",winter 2023-24,wind storm,240.0,3.882,-1.733,303.151,82.75,814.15,1255.234
+alternative: separate severe range,winter 2023-24,all,2711.0,2.866,-1.049,231.264,93.065,836.28,966.917
+alternative: separate severe range,winter 2023-24,ordinary,2423.0,2.792,-0.977,224.253,93.066,822.587,945.458
+alternative: separate severe range,winter 2023-24,severe weather,288.0,3.484,-1.651,283.46,93.056,951.474,1147.454
+alternative: separate severe range,winter 2023-24,snow storm,48.0,3.259,-2.582,299.953,91.667,1007.762,1390.793
+alternative: separate severe range,winter 2023-24,wind storm,240.0,3.529,-1.452,280.045,93.333,940.217,1098.787
+alternative: 2 years,winter 2023-24,all,2711.0,2.826,-0.892,230.24,93.471,837.587,964.316
+alternative: 2 years,winter 2023-24,ordinary,2423.0,2.747,-0.827,222.813,94.263,837.518,947.227
+alternative: 2 years,winter 2023-24,severe weather,288.0,3.494,-1.44,285.164,86.806,838.169,1108.081
+alternative: 2 years,winter 2023-24,snow storm,48.0,3.102,-2.231,295.671,89.583,897.67,1151.253
+alternative: 2 years,winter 2023-24,wind storm,240.0,3.572,-1.271,283.016,86.25,826.268,1099.446
+alternative: all years,winter 2023-24,all,2711.0,2.884,-0.918,233.421,92.328,829.903,979.171
+alternative: all years,winter 2023-24,ordinary,2423.0,2.809,-0.84,226.379,92.819,830.084,962.139
+alternative: all years,winter 2023-24,severe weather,288.0,3.516,-1.579,285.875,88.194,828.379,1122.472
+alternative: all years,winter 2023-24,snow storm,48.0,3.118,-2.331,294.007,91.667,883.541,1182.035
+alternative: all years,winter 2023-24,wind storm,240.0,3.596,-1.419,284.22,87.5,817.346,1110.559
+alternative: no weather forecast,winter 2023-24,all,2711.0,4.061,-0.608,353.079,93.619,1327.59,1523.83
+alternative: no weather forecast,winter 2023-24,ordinary,2423.0,3.934,-0.328,341.187,94.965,1331.15,1493.176
+alternative: no weather forecast,winter 2023-24,severe weather,288.0,5.133,-2.97,440.594,82.292,1297.641,1781.728
+alternative: no weather forecast,winter 2023-24,snow storm,48.0,7.226,-6.717,676.674,77.083,1328.424,2347.419
+alternative: no weather forecast,winter 2023-24,wind storm,240.0,4.714,-2.169,375.992,83.333,1291.485,1668.59
+alternative: gradient boosting,winter 2023-24,all,2711.0,2.652,-0.264,228.741,75.913,538.461,1086.094
+alternative: gradient boosting,winter 2023-24,ordinary,2423.0,2.581,-0.206,221.538,77.59,533.187,1014.585
+alternative: gradient boosting,winter 2023-24,severe weather,288.0,3.245,-0.752,282.152,61.806,582.835,1687.712
+alternative: gradient boosting,winter 2023-24,snow storm,48.0,3.977,-2.747,385.295,52.083,655.964,2271.767
+alternative: gradient boosting,winter 2023-24,wind storm,240.0,3.098,-0.326,256.596,63.75,568.209,1570.902
+"original, scaling mistake",winter 2024-25,all,2687.0,9.279,-8.131,716.452,73.242,2452.764,4393.7
+"original, scaling mistake",winter 2024-25,ordinary,2111.0,9.201,-8.043,712.007,72.525,1575.518,3622.599
+"original, scaling mistake",winter 2024-25,severe weather,576.0,9.565,-8.442,732.514,75.868,5667.81,7219.73
+"original, scaling mistake",winter 2024-25,snow storm,96.0,8.481,-6.739,659.467,77.083,1622.811,3039.348
+"original, scaling mistake",winter 2024-25,wind storm,408.0,9.625,-8.527,714.687,71.324,1614.693,3472.335
+"original, scaling mistake",winter 2024-25,extreme cold,72.0,10.669,-9.931,904.625,100.0,34028.808,34028.808
+"original, scaling fixed",winter 2024-25,all,2687.0,5.312,-0.604,433.458,95.311,2624.179,2874.432
+"original, scaling fixed",winter 2024-25,ordinary,2111.0,5.308,-0.812,435.433,94.979,1698.763,1962.513
+"original, scaling fixed",winter 2024-25,severe weather,576.0,5.328,0.129,426.14,96.528,6015.768,6216.553
+"original, scaling fixed",winter 2024-25,snow storm,96.0,6.95,2.939,523.91,87.5,1788.853,2611.373
+"original, scaling fixed",winter 2024-25,wind storm,408.0,4.868,0.636,380.962,98.039,1763.14,1853.067
+"original, scaling fixed",winter 2024-25,extreme cold,72.0,5.776,-5.434,514.172,100.0,35749.879,35749.879
++ 3 years of training,winter 2024-25,all,2687.0,5.297,-0.703,433.136,94.715,1661.415,1937.796
++ 3 years of training,winter 2024-25,ordinary,2111.0,5.323,-0.811,435.784,94.268,1644.682,1936.408
++ 3 years of training,winter 2024-25,severe weather,576.0,5.203,-0.32,423.289,96.354,1722.738,1942.882
++ 3 years of training,winter 2024-25,snow storm,96.0,6.735,2.745,515.642,87.5,1717.325,2630.098
++ 3 years of training,winter 2024-25,wind storm,408.0,5.019,-1.704,398.307,97.794,1663.811,1759.833
++ 3 years of training,winter 2024-25,extreme cold,72.0,4.207,2.897,424.105,100.0,2063.871,2063.871
+"+ day-type shapes, recent level",winter 2024-25,all,2687.0,4.311,-0.761,363.621,94.343,1419.059,1690.642
+"+ day-type shapes, recent level",winter 2024-25,ordinary,2111.0,4.133,-0.603,350.023,94.837,1408.712,1664.599
+"+ day-type shapes, recent level",winter 2024-25,severe weather,576.0,4.966,-1.317,409.615,92.535,1456.982,1786.087
+"+ day-type shapes, recent level",winter 2024-25,snow storm,96.0,6.235,-4.58,522.94,79.167,1363.782,2415.456
+"+ day-type shapes, recent level",winter 2024-25,wind storm,408.0,4.729,-0.304,383.297,94.363,1442.145,1659.311
+"+ day-type shapes, recent level",winter 2024-25,extreme cold,72.0,4.617,-2.537,380.957,100.0,1665.325,1665.325
+"+ temperature, snow, wind",winter 2024-25,all,2687.0,3.39,-1.184,291.164,92.333,1028.221,1317.467
+"+ temperature, snow, wind",winter 2024-25,ordinary,2111.0,3.301,-1.09,282.306,92.942,1019.644,1284.934
+"+ temperature, snow, wind",winter 2024-25,severe weather,576.0,3.714,-1.515,321.547,90.104,1059.655,1436.697
+"+ temperature, snow, wind",winter 2024-25,snow storm,96.0,4.183,-0.709,340.521,85.417,1034.075,1638.533
+"+ temperature, snow, wind",winter 2024-25,wind storm,408.0,3.508,-1.195,306.957,91.422,1042.284,1407.393
+"+ temperature, snow, wind",winter 2024-25,extreme cold,72.0,4.26,-3.947,372.299,88.889,1192.199,1333.639
+"+ deep cold, dull days, season",winter 2024-25,all,2687.0,3.04,-0.803,259.494,91.961,908.879,1147.231
+"+ deep cold, dull days, season",winter 2024-25,ordinary,2111.0,3.009,-0.891,256.039,92.184,899.676,1148.092
+"+ deep cold, dull days, season",winter 2024-25,severe weather,576.0,3.157,-0.494,271.779,91.146,942.609,1144.077
+"+ deep cold, dull days, season",winter 2024-25,snow storm,96.0,3.457,-1.036,280.065,84.375,906.983,1302.612
+"+ deep cold, dull days, season",winter 2024-25,wind storm,408.0,3.139,-1.013,264.833,92.157,919.155,1103.419
+"+ deep cold, dull days, season",winter 2024-25,extreme cold,72.0,2.858,2.603,298.141,94.444,1123.015,1163.095
++ lag effect by time of day,winter 2024-25,all,2687.0,3.012,-0.765,255.21,92.371,901.294,1136.21
++ lag effect by time of day,winter 2024-25,ordinary,2111.0,2.996,-0.847,253.243,92.373,892.175,1140.502
++ lag effect by time of day,winter 2024-25,severe weather,576.0,3.069,-0.477,262.292,92.361,934.715,1120.481
++ lag effect by time of day,winter 2024-25,snow storm,96.0,3.368,-1.09,274.311,86.458,897.041,1252.609
++ lag effect by time of day,winter 2024-25,wind storm,408.0,3.051,-0.942,255.114,92.402,912.025,1090.621
++ lag effect by time of day,winter 2024-25,extreme cold,72.0,2.776,2.435,285.033,100.0,1113.52,1113.52
++ range by hour (chosen),winter 2024-25,all,2687.0,3.011,-0.74,256.666,91.85,894.761,1090.613
++ range by hour (chosen),winter 2024-25,ordinary,2111.0,2.983,-0.821,253.076,92.421,885.615,1065.352
++ range by hour (chosen),winter 2024-25,severe weather,576.0,3.113,-0.452,269.415,89.757,928.281,1183.194
++ range by hour (chosen),winter 2024-25,snow storm,96.0,3.404,-1.521,282.859,82.292,894.014,1346.537
++ range by hour (chosen),winter 2024-25,wind storm,408.0,3.097,-0.815,260.635,90.931,904.104,1136.437
++ range by hour (chosen),winter 2024-25,extreme cold,72.0,2.818,2.477,298.426,93.056,1110.972,1230.359
+"chosen, simulated weather forecast",winter 2024-25,all,2687.0,3.461,-0.579,297.759,88.096,898.544,1248.862
+"chosen, simulated weather forecast",winter 2024-25,ordinary,2111.0,3.399,-0.673,290.437,88.842,888.794,1206.413
+"chosen, simulated weather forecast",winter 2024-25,severe weather,576.0,3.686,-0.247,322.252,85.365,934.276,1404.436
+"chosen, simulated weather forecast",winter 2024-25,snow storm,96.0,3.852,-1.386,311.054,83.698,895.977,1390.289
+"chosen, simulated weather forecast",winter 2024-25,wind storm,408.0,3.605,-0.628,306.811,85.882,910.948,1356.671
+"chosen, simulated weather forecast",winter 2024-25,extreme cold,72.0,3.927,2.845,399.618,84.653,1117.536,1693.967
+alternative: separate severe range,winter 2024-25,all,2687.0,3.017,-0.715,256.943,92.482,918.654,1098.381
+alternative: separate severe range,winter 2024-25,ordinary,2111.0,2.98,-0.799,252.636,92.089,880.251,1068.395
+alternative: separate severe range,winter 2024-25,severe weather,576.0,3.15,-0.416,272.145,93.924,1059.4,1208.278
+alternative: separate severe range,winter 2024-25,snow storm,96.0,3.385,-1.474,278.626,88.542,1021.693,1314.073
+alternative: separate severe range,winter 2024-25,wind storm,408.0,3.131,-0.82,262.924,94.608,1031.784,1166.259
+alternative: separate severe range,winter 2024-25,extreme cold,72.0,2.946,2.699,311.87,97.222,1266.163,1305.32
+alternative: 2 years,winter 2024-25,all,2687.0,2.992,-0.23,258.941,91.999,888.456,1096.939
+alternative: 2 years,winter 2024-25,ordinary,2111.0,2.891,-0.348,248.252,93.036,878.166,1048.615
+alternative: 2 years,winter 2024-25,severe weather,576.0,3.363,0.189,294.821,88.194,926.168,1274.042
+alternative: 2 years,winter 2024-25,snow storm,96.0,3.27,-1.296,277.581,83.333,887.422,1415.035
+alternative: 2 years,winter 2024-25,wind storm,408.0,3.156,-0.43,259.595,90.441,899.041,1158.332
+alternative: 2 years,winter 2024-25,extreme cold,72.0,4.662,4.816,459.07,81.944,1131.55,1741.738
+alternative: all years,winter 2024-25,all,2687.0,3.143,-1.005,265.258,90.435,882.112,1123.823
+alternative: all years,winter 2024-25,ordinary,2111.0,3.117,-1.034,262.096,91.0,873.599,1102.472
+alternative: all years,winter 2024-25,severe weather,576.0,3.239,-0.901,276.538,88.368,913.31,1202.072
+alternative: all years,winter 2024-25,snow storm,96.0,3.476,-1.66,283.576,82.292,882.115,1275.756
+alternative: all years,winter 2024-25,wind storm,408.0,3.279,-1.358,273.248,88.48,888.684,1189.506
+alternative: all years,winter 2024-25,extreme cold,72.0,2.697,2.133,285.421,95.833,1094.453,1175.034
+alternative: no weather forecast,winter 2024-25,all,2687.0,4.21,-1.005,375.337,92.371,1380.668,1657.303
+alternative: no weather forecast,winter 2024-25,ordinary,2111.0,3.968,-0.899,354.354,93.368,1369.288,1602.163
+alternative: no weather forecast,winter 2024-25,severe weather,576.0,5.097,-1.378,443.838,88.715,1422.372,1859.385
+alternative: no weather forecast,winter 2024-25,snow storm,96.0,6.361,-5.696,572.294,84.375,1315.402,2017.82
+alternative: no weather forecast,winter 2024-25,wind storm,408.0,4.926,-0.492,418.735,89.951,1405.617,1819.934
+alternative: no weather forecast,winter 2024-25,extreme cold,72.0,4.379,-0.819,381.649,87.5,1659.942,1871.693
+alternative: gradient boosting,winter 2024-25,all,2687.0,2.909,-0.129,256.061,74.209,603.354,1363.191
+alternative: gradient boosting,winter 2024-25,ordinary,2111.0,2.832,-0.07,253.571,75.272,587.513,1317.963
+alternative: gradient boosting,winter 2024-25,severe weather,576.0,3.191,-0.338,264.987,70.312,661.406,1528.945
+alternative: gradient boosting,winter 2024-25,snow storm,96.0,3.411,-1.22,293.963,72.917,830.049,1468.478
+alternative: gradient boosting,winter 2024-25,wind storm,408.0,3.201,0.274,261.237,72.794,669.33,1458.31
+alternative: gradient boosting,winter 2024-25,extreme cold,72.0,2.843,-2.293,244.553,52.778,391.647,2009.831
+"original, scaling mistake",winter 2025-26,all,2687.0,11.712,-10.882,924.293,62.635,1799.444,5156.69
+"original, scaling mistake",winter 2025-26,ordinary,2111.0,11.412,-10.828,896.57,64.709,1774.826,4750.554
+"original, scaling mistake",winter 2025-26,severe weather,576.0,12.815,-11.071,1019.472,55.035,1889.668,6645.147
+"original, scaling mistake",winter 2025-26,snow storm,120.0,11.979,-10.877,1009.322,60.833,1983.008,6039.82
+"original, scaling mistake",winter 2025-26,wind storm,288.0,17.594,-17.484,1226.026,28.472,1579.633,9506.677
+"original, scaling mistake",winter 2025-26,extreme cold,240.0,7.886,-5.552,767.856,82.083,2240.719,3752.121
+"original, scaling mistake",winter 2025-26,NOAA storm hours,400.0,12.035,-10.935,982.933,62.25,1893.329,5803.912
+"original, scaling fixed",winter 2025-26,all,2687.0,5.658,-0.524,480.934,95.274,2007.948,2215.84
+"original, scaling fixed",winter 2025-26,ordinary,2111.0,5.438,-0.866,466.028,95.168,1972.611,2194.66
+"original, scaling fixed",winter 2025-26,severe weather,576.0,6.466,0.666,532.002,95.66,2137.456,2293.463
+"original, scaling fixed",winter 2025-26,snow storm,120.0,5.992,-0.629,527.503,95.0,2201.663,2329.158
+"original, scaling fixed",winter 2025-26,wind storm,288.0,7.092,-2.461,534.671,93.403,1855.894,2114.785
+"original, scaling fixed",winter 2025-26,extreme cold,240.0,5.975,3.303,550.391,97.5,2460.226,2523.974
+"original, scaling fixed",winter 2025-26,NOAA storm hours,400.0,6.718,0.033,557.631,93.75,2127.443,2385.923
++ 3 years of training,winter 2025-26,all,2687.0,5.678,-0.281,485.311,93.301,1793.739,2118.49
++ 3 years of training,winter 2025-26,ordinary,2111.0,5.458,-0.916,467.624,93.131,1760.369,2107.237
++ 3 years of training,winter 2025-26,severe weather,576.0,6.483,1.928,545.247,93.924,1916.037,2159.728
++ 3 years of training,winter 2025-26,snow storm,120.0,5.988,3.602,555.9,92.5,2025.175,2485.856
++ 3 years of training,winter 2025-26,wind storm,288.0,6.319,-1.813,484.331,91.667,1664.976,1957.391
++ 3 years of training,winter 2025-26,extreme cold,240.0,6.934,5.258,631.632,95.417,2206.234,2440.196
++ 3 years of training,winter 2025-26,NOAA storm hours,400.0,6.605,0.979,554.331,92.25,1902.601,2322.919
+"+ day-type shapes, recent level",winter 2025-26,all,2687.0,4.796,-1.374,426.332,92.445,1506.502,1878.409
+"+ day-type shapes, recent level",winter 2025-26,ordinary,2111.0,4.563,-0.944,407.636,93.131,1495.104,1881.046
+"+ day-type shapes, recent level",winter 2025-26,severe weather,576.0,5.649,-2.868,488.777,89.931,1548.277,1868.746
+"+ day-type shapes, recent level",winter 2025-26,snow storm,120.0,5.476,-1.413,531.612,90.0,1630.619,2245.206
+"+ day-type shapes, recent level",winter 2025-26,wind storm,288.0,5.485,-1.11,425.52,91.667,1425.547,1660.961
+"+ day-type shapes, recent level",winter 2025-26,extreme cold,240.0,6.175,-5.369,578.079,85.833,1678.75,2165.377
+"+ day-type shapes, recent level",winter 2025-26,NOAA storm hours,400.0,5.718,-2.982,521.734,87.0,1548.943,2145.299
+"+ temperature, snow, wind",winter 2025-26,all,2687.0,3.645,-1.188,333.722,91.626,1094.54,1476.18
+"+ temperature, snow, wind",winter 2025-26,ordinary,2111.0,3.349,-1.225,295.175,93.273,1080.177,1349.361
+"+ temperature, snow, wind",winter 2025-26,severe weather,576.0,4.731,-1.059,447.455,85.59,1147.177,1940.962
+"+ temperature, snow, wind",winter 2025-26,snow storm,120.0,5.995,4.086,634.561,76.667,1266.202,3557.76
+"+ temperature, snow, wind",winter 2025-26,wind storm,288.0,4.797,-0.101,436.153,86.111,1043.755,2084.15
+"+ temperature, snow, wind",winter 2025-26,extreme cold,240.0,4.614,-2.995,432.082,86.25,1252.736,1555.578
+"+ temperature, snow, wind",winter 2025-26,NOAA storm hours,400.0,4.764,-0.488,465.865,84.75,1158.444,2092.359
+"+ deep cold, dull days, season",winter 2025-26,all,2687.0,3.501,0.062,326.382,88.686,962.669,1439.294
+"+ deep cold, dull days, season",winter 2025-26,ordinary,2111.0,3.228,-0.476,287.083,90.099,944.752,1307.544
+"+ deep cold, dull days, season",winter 2025-26,severe weather,576.0,4.503,1.932,441.454,83.507,1028.333,1922.149
+"+ deep cold, dull days, season",winter 2025-26,snow storm,120.0,6.485,5.015,631.609,67.5,1110.564,3506.221
+"+ deep cold, dull days, season",winter 2025-26,wind storm,288.0,3.87,-1.383,339.393,87.153,895.74,1470.479
+"+ deep cold, dull days, season",winter 2025-26,extreme cold,240.0,4.882,4.707,479.868,82.5,1177.683,1987.506
+"+ deep cold, dull days, season",winter 2025-26,NOAA storm hours,400.0,4.057,2.015,428.693,86.25,1032.277,1907.214
++ lag effect by time of day,winter 2025-26,all,2687.0,3.44,0.024,318.655,89.505,954.603,1409.004
++ lag effect by time of day,winter 2025-26,ordinary,2111.0,3.191,-0.477,282.812,90.763,937.207,1288.709
++ lag effect by time of day,winter 2025-26,severe weather,576.0,4.35,1.767,424.914,84.896,1018.356,1849.876
++ lag effect by time of day,winter 2025-26,snow storm,120.0,6.2,4.714,618.175,74.167,1099.713,3425.485
++ lag effect by time of day,winter 2025-26,wind storm,288.0,3.883,-1.314,337.941,87.5,887.445,1456.345
++ lag effect by time of day,winter 2025-26,extreme cold,240.0,4.55,4.323,445.896,84.167,1166.808,1838.133
++ lag effect by time of day,winter 2025-26,NOAA storm hours,400.0,3.912,1.908,414.608,88.0,1022.685,1843.77
++ range by hour (chosen),winter 2025-26,all,2687.0,3.403,-0.008,315.508,88.351,942.849,1324.378
++ range by hour (chosen),winter 2025-26,ordinary,2111.0,3.194,-0.5,284.192,89.531,925.113,1214.58
++ range by hour (chosen),winter 2025-26,severe weather,576.0,4.17,1.699,410.334,84.028,1007.849,1726.78
++ range by hour (chosen),winter 2025-26,snow storm,120.0,5.93,4.495,593.685,73.333,1095.684,3022.674
++ range by hour (chosen),winter 2025-26,wind storm,288.0,3.806,-1.13,336.793,85.069,878.529,1427.879
++ range by hour (chosen),winter 2025-26,extreme cold,240.0,4.296,4.046,428.094,83.75,1152.54,1776.326
++ range by hour (chosen),winter 2025-26,NOAA storm hours,400.0,3.759,1.729,401.101,85.75,981.449,1728.169
+"chosen, simulated weather forecast",winter 2025-26,all,2687.0,3.985,0.224,375.512,82.994,947.624,1627.641
+"chosen, simulated weather forecast",winter 2025-26,ordinary,2111.0,3.738,-0.247,330.745,84.808,929.545,1419.268
+"chosen, simulated weather forecast",winter 2025-26,severe weather,576.0,4.892,1.862,505.141,76.345,1013.882,2391.313
+"chosen, simulated weather forecast",winter 2025-26,snow storm,120.0,6.983,4.819,713.094,62.958,1105.384,4176.745
+"chosen, simulated weather forecast",winter 2025-26,wind storm,288.0,4.304,-0.796,389.035,79.757,885.076,1768.441
+"chosen, simulated weather forecast",winter 2025-26,extreme cold,240.0,5.211,4.009,555.768,73.875,1157.835,2777.149
+"chosen, simulated weather forecast",winter 2025-26,NOAA storm hours,400.0,4.638,2.055,500.267,77.375,989.445,2382.78
+alternative: separate severe range,winter 2025-26,all,2687.0,3.442,0.091,320.916,88.798,972.884,1326.841
+alternative: separate severe range,winter 2025-26,ordinary,2111.0,3.208,-0.42,286.212,88.726,915.152,1218.171
+alternative: separate severe range,winter 2025-26,severe weather,576.0,4.301,1.869,424.509,89.062,1184.465,1725.108
+alternative: separate severe range,winter 2025-26,snow storm,120.0,6.129,4.723,614.486,76.667,1281.362,2874.314
+alternative: separate severe range,winter 2025-26,wind storm,288.0,3.829,-1.119,339.51,90.278,1034.277,1403.329
+alternative: separate severe range,winter 2025-26,extreme cold,240.0,4.553,4.365,450.36,89.583,1354.076,1784.946
+alternative: separate severe range,winter 2025-26,NOAA storm hours,400.0,3.899,1.903,416.993,90.0,1103.683,1695.309
+alternative: 2 years,winter 2025-26,all,2687.0,3.415,0.077,318.964,88.612,958.286,1330.564
+alternative: 2 years,winter 2025-26,ordinary,2111.0,3.169,-0.482,281.009,90.052,938.739,1200.668
+alternative: 2 years,winter 2025-26,severe weather,576.0,4.318,2.023,430.343,83.333,1029.927,1806.62
+alternative: 2 years,winter 2025-26,snow storm,120.0,6.474,5.194,637.593,70.833,1131.521,3238.831
+alternative: 2 years,winter 2025-26,wind storm,288.0,3.779,-0.918,347.052,86.458,895.723,1483.028
+alternative: 2 years,winter 2025-26,extreme cold,240.0,4.627,4.506,457.2,81.25,1179.923,1873.136
+alternative: 2 years,winter 2025-26,NOAA storm hours,400.0,3.999,2.127,426.426,85.5,1003.68,1818.23
+alternative: all years,winter 2025-26,all,2687.0,3.354,-0.84,298.523,87.533,931.44,1287.153
+alternative: all years,winter 2025-26,ordinary,2111.0,3.304,-1.129,287.175,88.063,916.936,1239.695
+alternative: all years,winter 2025-26,severe weather,576.0,3.538,0.165,336.86,85.59,984.597,1461.081
+alternative: all years,winter 2025-26,snow storm,120.0,4.665,2.776,464.621,76.667,1057.287,2224.893
+alternative: all years,winter 2025-26,wind storm,288.0,4.028,-1.584,339.548,79.861,872.957,1422.507
+alternative: all years,winter 2025-26,extreme cold,240.0,2.807,1.49,298.546,93.75,1111.244,1391.266
+alternative: all years,winter 2025-26,NOAA storm hours,400.0,3.24,0.262,324.718,87.5,961.145,1398.216
+alternative: no weather forecast,winter 2025-26,all,2687.0,4.753,-1.539,431.824,89.282,1455.757,1818.742
+alternative: no weather forecast,winter 2025-26,ordinary,2111.0,4.613,-1.266,419.785,90.621,1441.768,1781.174
+alternative: no weather forecast,winter 2025-26,severe weather,576.0,5.27,-2.487,473.336,84.375,1507.024,1956.423
+alternative: no weather forecast,winter 2025-26,snow storm,120.0,5.175,-1.053,531.233,86.667,1584.649,2044.301
+alternative: no weather forecast,winter 2025-26,wind storm,288.0,5.419,-1.132,429.109,82.639,1385.405,1803.372
+alternative: no weather forecast,winter 2025-26,extreme cold,240.0,5.342,-4.542,542.267,85.417,1637.181,2166.787
+alternative: no weather forecast,winter 2025-26,NOAA storm hours,400.0,5.415,-2.751,511.332,82.5,1441.612,2072.285
+alternative: gradient boosting,winter 2025-26,all,2687.0,3.249,-0.702,299.121,74.023,685.412,1448.641
+alternative: gradient boosting,winter 2025-26,ordinary,2111.0,3.112,-0.595,283.993,73.188,639.834,1405.787
+alternative: gradient boosting,winter 2025-26,severe weather,576.0,3.751,-1.071,349.004,77.083,852.451,1605.698
+alternative: gradient boosting,winter 2025-26,snow storm,120.0,4.898,1.912,451.917,68.333,965.277,2308.79
+alternative: gradient boosting,winter 2025-26,wind storm,288.0,3.765,-0.377,313.546,73.958,721.236,1514.397
+alternative: gradient boosting,winter 2025-26,extreme cold,240.0,3.637,-2.645,385.427,80.833,968.665,1687.301
+alternative: gradient boosting,winter 2025-26,NOAA storm hours,400.0,3.78,-0.938,363.341,76.5,870.703,1817.696

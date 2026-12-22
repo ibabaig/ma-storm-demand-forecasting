@@ -52,6 +52,8 @@ It learns from January to November 2025 and is tested on the following winter (D
 
 ### 4. Check it
 
+`checks/storm_types_check.py` shows what happens if summer events are counted as storms (D4).
+
 Accuracy goes to `results/`, always beside the "repeat yesterday" rule (D17). Charts go to `plots/`.
 
 ## Reading the model's effects

@@ -16,7 +16,7 @@ Each entry gives the choice, the reason, the evidence and the limits. The origin
 | D4 | Winter storm types only | New | Stated |
 | D5 | Join reports less than 6 hours apart | New | Stated |
 | D6 | Severity from 1 to 3 | New | Stated |
-| D7 | Count an hour if any part is in a storm | New | Not recorded |
+| D7 | Count an hour if any part is in a storm | New | Stated |
 | D8 | Demand 24 and 168 hours ago | Original | Stated in part |
 | D9 | Hour of day and weekend | Original | Inferred |
 | D10 | Storm type, severity and gust | Original | Inferred |
@@ -49,8 +49,8 @@ The original labelling script was not saved. These rules are a rebuild, not a co
 ### D4. Winter storm types only
 - **Choice:** snow, ice, cold and wind events on land in Massachusetts.
 - **Alternative:** the original also counted summer events such as heat waves and thunderstorms.
-- **Reason:** stated. The question is about winter storms. A heat wave in June 2025 set the year's highest demand, which taught the model that severe "storms" use far more power.
-- **Evidence:** when the scaling fix was tested with summer events included, storm forecasts were about 640 MWh too high, with a 12.0% error. With winter types only, they are 104 MWh too high, with a 6.4% error. The 640 MWh run is not saved in `results/`.
+- **Reason:** stated. The question is about winter storms. A heat wave in June 2025 set the year's highest demand, which taught the model that "storms" go with much higher demand.
+- **Evidence:** in a simplified check of the same model (least squares), counting summer events makes winter storm forecasts 641 MWh too high, with an 11.6% error. With winter types only, they are 105 MWh too high, with a 6.4% error. See `results/storm_types_check.csv`.
 - **Limits:** wind events count all year, so training includes a few from May and June.
 
 ### D5. Join reports less than 6 hours apart
@@ -64,7 +64,7 @@ The original labelling script was not saved. These rules are a rebuild, not a co
 - **Limits:** it treats the step from 1 to 2 as equal to the step from 2 to 3. A window takes its most severe report, even if that covered one county.
 
 ### D7. Count an hour if any part is in a storm
-- **Reason:** not recorded. The effect is to keep the first and last part-hours of each storm.
+- **Reason:** stated. Demand is only known by the hour, and this keeps short storms that never fill a whole hour. It adds at most part of an hour at each end of a storm.
 - **Detail:** NOAA times are in Eastern Standard Time all year and are converted to UTC. EIA stamps each hour at its end, and the code allows for that.
 - **Limits:** every hour in a window gets all of that window's types, even if they happened at different times.
 

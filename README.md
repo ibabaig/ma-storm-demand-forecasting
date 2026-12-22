@@ -56,7 +56,7 @@ The first run downloads about 40 MB. To run the tests: `python -m pytest`.
 ## Read more
 
 - [How the project works](docs/PROCESS.md): each step, the results and their limits, in plain language.
-- [Model decisions](docs/DECISIONS.md): what was chosen, why, and the evidence.
+- [Data and storm label decisions](docs/DECISIONS.md): what was chosen, why, and the evidence. It links to the decisions for the improved models.
 
 ## Data sources
 

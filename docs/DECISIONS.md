@@ -6,7 +6,9 @@ Each entry gives the choice, the reason, the evidence and the limits. The origin
 - **Inferred:** a common reason for this choice. The original authors did not record it, and it may not be theirs.
 - **Not recorded:** no reason was found.
 
-**Status, 22 December 2026:** covers the data and the corrected storm model. Decisions for the improved time-series and weather models will be added when they are tested.
+This file covers the data, the storm labels and the corrected original model. The 24 decisions behind the improved hourly and daily models are in [MODEL_DECISIONS.md](MODEL_DECISIONS.md).
+
+Where the improved models chose differently, the entry says so under **Since improved**.
 
 | # | Decision | From | Reason |
 |---|---|---|---|
@@ -33,6 +35,7 @@ Each entry gives the choice, the reason, the evidence and the limits. The origin
 ### D1. Massachusetts, January 2025 to March 2026
 - **Reason:** not recorded. The original's first time-series script covered 2021 to 2025 and was later moved to 2025 onward, with the message "Update date range". This repository keeps the same period so results can be compared.
 - **Limits:** training includes only one part-winter, January to March 2025. Demand is available from 2018, so a longer period is possible.
+- **Since improved:** the new models train on three years.
 
 ### D2. Hourly demand for the whole state
 - **Reason:** inferred. Storm effects and daily peaks happen within a day, and daily totals would hide them.
@@ -79,16 +82,19 @@ The original labelling script was not saved. These rules are a rebuild, not a co
 - **Reason:** inferred. Demand follows daily routines. Giving each hour its own effect lets the daily shape take any form.
 - **Evidence:** weekends are about 4% lower.
 - **Limits:** holidays count as ordinary days, and the test period includes Christmas and New Year.
+- **Since improved:** the new models include holidays and Christmas week.
 
 ### D10. Storm type, severity and gust
 - **Reason:** inferred. The project asks about storms, so the model needs to know when they happen.
 - **Evidence:** cold and severity have clear effects. Snow, wind and gust do not.
 - **Limits:** the inputs overlap, come from reports written after the storm, and do not include temperature. The model does not beat "repeat yesterday" in storm hours, so these inputs have not yet proved their worth.
+- **Since improved:** the new models use measured temperature, snow and wind instead of storm labels.
 
 ### D11. Bayesian regression
 - **Reason:** stated in the original README: "to quantify uncertainty in forecasts and provide probabilistic predictions".
 - **Evidence:** the 90% range covers 96% of test hours. With the original scaling it covered 66%.
 - **Limits:** every hour gets the same percentage uncertainty, storm or not.
+- **Since improved:** the hourly model has a separate range for each hour of the day, but covers too few hours in storms.
 
 ### D12. Predict the logarithm of demand
 - **Reason:** inferred. Misses tend to grow with demand, and logarithms put them in percentage terms. Forecasts cannot go negative.
@@ -98,16 +104,19 @@ The original labelling script was not saved. These rules are a rebuild, not a co
 - **Reason:** not recorded, beyond a comment calling them "informative means" for "key predictors". This repository leaves them alone so that the scaling fix is the only change to the model itself.
 - **Limits:** 0.5 is out of scale. It says that a one-step rise in yesterday's demand (one standard deviation) raises today's by about 65%, while the data say about 14%.
 - **Why it probably matters little:** the priors are wide and there are 7,848 training hours. This has not been tested.
+- **Since improved:** the new model uses weak priors centred on zero.
 
 ### D14. 5,000 draws, first 1,000 dropped
 - **What it means:** the method, Gibbs sampling, draws thousands of plausible answers one after another. Early ones are dropped as warm-up.
 - **Reason:** stated for dropping early draws. The numbers are not explained.
 - **Evidence:** the first and second halves have a similar spread for every main effect (`settled` in `results/coefficients.csv`).
 - **Limits:** this is one chain. Several chains from different starting points would be a stronger check.
+- **Since improved:** the new model runs four chains, and they agree.
 
 ### D15. Train to November 2025, test after
 - **Reason:** inferred. Testing on later dates copies real forecasting. A random split would let the model see the hours either side of each test hour.
 - **Limits:** one test winter. Choosing between models by their score on it would also make the winner look better than it is, so new models should be chosen on earlier winters.
+- **Since improved:** the new models were chosen on winters 2023-24 and 2024-25.
 
 ### D16. Scale with the training average
 - **Choice:** the average and spread of each input are learned from training data and reused for the test.

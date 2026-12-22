@@ -53,6 +53,11 @@ The first run downloads about 40 MB. To run the tests: `python -m pytest`.
 - Storm details come from NOAA's reports, written after each storm. A live forecast would need weather forecasts instead, so storm-hour accuracy here is a best case.
 - The original script that labelled storms was not saved. The labelling here is a documented rebuild, so storm-hour counts differ from the original's.
 
+## Read more
+
+- [How the project works](docs/PROCESS.md): each step, the results and their limits, in plain language.
+- [Data and storm label decisions](docs/DECISIONS.md): what was chosen, why, and the evidence. It links to the decisions for the improved models.
+
 ## Data sources
 
 - Demand: U.S. Energy Information Administration, EIA-930, republished by [Catalyst Cooperative's PUDL project](https://catalyst.coop/pudl/).

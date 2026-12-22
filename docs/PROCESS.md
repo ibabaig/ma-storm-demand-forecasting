@@ -71,9 +71,17 @@ Two models, both for the whole state and one day ahead:
 
 Choices were made on two earlier winters and tested once on winter 2025-26. These models use measured weather, not NOAA's storm labels, because the labels are written after a storm. The labels are used only for scoring.
 
-### Results and charts
+### 6 to 8. Charts and Tableau
 
-Tables go to `results/`, always beside the "repeat yesterday" rule (D17). Diagnostic charts go to `plots/`.
+- **6.** `charts/prepare_data.py` gathers the results into the tables the charts and dashboard use.
+- **7.** `charts/make_charts.py` draws the charts.
+- **8.** `tableau/build_workbook.py` builds the Tableau workbook, `tableau/ma_storm_demand.twbx`.
+
+[CHARTS.md](CHARTS.md) gives the question each chart answers and the reason for its design.
+
+### Where results go
+
+Tables go to `results/`, with the "repeat yesterday" rule beside the models (D17). Charts go to `plots/`.
 
 ## Reading the corrected original model's effects
 

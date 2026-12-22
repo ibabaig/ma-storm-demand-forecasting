@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.Rhistory
+Rplots.pdf
+.DS_Store
+.env
+# Downloaded source files; pipeline/ fetches them again when missing
+data/raw/

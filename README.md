@@ -1,0 +1,58 @@
+# Forecasting Massachusetts electricity demand in winter storms
+
+This project forecasts hourly electricity demand for Massachusetts one day ahead, with a range that shows how sure the forecast is, and checks how well it holds up during winter storms.
+
+It builds on [ML2Project](https://github.com/rjoh10/ML2Project), a DS 4420 course project by Iba Baig and Rhea Johnson.
+
+## Main result
+
+Tested on 2,665 hours from December 2025 to March 2026, which the model never saw in training:
+
+| Method | Error, all hours | Error, storm hours | Average miss, storm hours | 90% range covers, storm hours |
+|---|---|---|---|---|
+| Original scaling | 11.4% | 11.5% | -762 MWh | 65% |
+| **Corrected scaling** | 5.6% | 6.4% | +104 MWh | 96% |
+| Repeat yesterday's demand | 6.2% | 6.4% | -125 MWh | not applicable |
+
+The corrected model halves the original's error and no longer runs low in storms. In storm hours it is only level with simply repeating yesterday's demand, so there is still room to improve.
+
+Error is the mean absolute percentage error. "Average miss" is forecast minus actual, so a negative number means the forecasts were too low. Full tables are in [`results/`](results).
+
+## What was wrong
+
+**The scaling mistake.** The model describes yesterday's and last week's demand as "above or below average". The original worked out that average separately for the test winter, so a cold, high-demand winter looked ordinary and forecasts came out too low. The average now comes from the training data only.
+
+**Storm labels that included summer.** The original counted heat waves and thunderstorms as storms. A June heat wave with record demand taught the model that severe "storms" use far more power. With the scaling fixed, that alone pushed winter storm forecasts about 640 MWh too high. Storms are now snow, ice, cold and wind events only.
+
+**Storms missing after 1 January 2026.** NOAA had not yet published them. The labels now cover the whole test period, including the January and February 2026 snowstorms.
+
+## Run it
+
+You need Python 3.10 or newer and R 4.1 or newer. No API key is needed.
+
+```bash
+pip install -r requirements.txt
+Rscript install_packages.R
+python run_all.py
+```
+
+The first run downloads about 40 MB. To run the tests: `python -m pytest`.
+
+## How it fits together
+
+| Step | File | Writes |
+|---|---|---|
+| 1. Download hourly demand | `pipeline/fetch_demand.py` | `data/ma_total_hourly.csv`, `data/ma_subregion_clean.csv` |
+| 2. Label storm hours | `pipeline/build_storms.py` | `data/ma_storm_windows.csv`, `data/ma_demand_with_storms.csv` |
+| 3. Fit and test the storm model | `models/bayesian_storm_model.R` | `data/ma_test_predictions.csv`, `results/`, `plots/` |
+
+## Limits
+
+- The test covers one winter.
+- Storm details come from NOAA's reports, written after each storm. A live forecast would need weather forecasts instead, so storm-hour accuracy here is a best case.
+- The original script that labelled storms was not saved. The labelling here is a documented rebuild, so storm-hour counts differ from the original's.
+
+## Data sources
+
+- Demand: U.S. Energy Information Administration, EIA-930, republished by [Catalyst Cooperative's PUDL project](https://catalyst.coop/pudl/).
+- Storms: [NOAA Storm Events Database](https://www.ncei.noaa.gov/stormevents/).

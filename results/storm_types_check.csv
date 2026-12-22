@@ -1,0 +1,5 @@
+storm_labels,subset,n,MAPE_pct,bias_MWh
+Winter events only (used),All test hours,2665,5.62,-57.89
+Winter events only (used),Winter storm hours,400,6.35,104.51
+Summer events counted too,All test hours,2665,6.43,-1.24
+Summer events counted too,Winter storm hours,400,11.63,641.35

@@ -22,9 +22,9 @@ Error is the mean absolute percentage error. "Average miss" is forecast minus ac
 
 **The scaling mistake.** The model describes yesterday's and last week's demand as "above or below average". The original worked out that average separately for the test winter, so a cold, high-demand winter looked ordinary and forecasts came out too low. The average now comes from the training data only.
 
-**Storm labels that included summer.** The original counted heat waves and thunderstorms as storms. A June heat wave with record demand taught the model that severe "storms" use far more power. With the scaling fixed, that alone pushed winter storm forecasts about 640 MWh too high. Storms are now snow, ice, cold and wind events only.
+**Storm labels that included summer.** The original counted heat waves and thunderstorms as storms. A June heat wave with record demand taught the model that severe "storms" use far more power. With the scaling fixed, that alone pushed winter storm forecasts about 640 MWh too high (see [`checks/storm_types_check.py`](checks/storm_types_check.py)). Storms are now snow, ice, cold and wind events only.
 
-**Storms missing after 1 January 2026.** NOAA had not yet published them. The labels now cover the whole test period, including the January and February 2026 snowstorms.
+**Storms missing after 1 January 2026.** The original labels stop there, most likely because NOAA had not yet published later events. The labels now cover the whole test period, including the January and February 2026 snowstorms.
 
 ## Run it
 
@@ -45,6 +45,7 @@ The first run downloads about 40 MB. To run the tests: `python -m pytest`.
 | 1. Download hourly demand | `pipeline/fetch_demand.py` | `data/ma_total_hourly.csv`, `data/ma_subregion_clean.csv` |
 | 2. Label storm hours | `pipeline/build_storms.py` | `data/ma_storm_windows.csv`, `data/ma_demand_with_storms.csv` |
 | 3. Fit and test the storm model | `models/bayesian_storm_model.R` | `data/ma_test_predictions.csv`, `results/`, `plots/` |
+| 4. Check the choice of storm types | `checks/storm_types_check.py` | `results/storm_types_check.csv` |
 
 ## Limits
 

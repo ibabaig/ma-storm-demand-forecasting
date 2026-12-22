@@ -14,9 +14,21 @@ Tested on 2,665 hours from December 2025 to March 2026, which the model never sa
 | **Corrected scaling** | 5.6% | 6.4% | +104 MWh | 96% |
 | Repeat yesterday's demand | 6.2% | 6.4% | -125 MWh | not applicable |
 
-The corrected model halves the original's error and no longer runs low in storms. In storm hours it is only level with simply repeating yesterday's demand, so there is still room to improve.
+The corrected model halves the original's error and no longer runs low in storms. In storm hours it is only level with simply repeating yesterday's demand, which the improved models below address by adding temperature.
 
 Error is the mean absolute percentage error. "Average miss" is forecast minus actual, so a negative number means the forecasts were too low. Full tables are in [`results/`](results).
+
+### Improved models
+
+Two further models add temperature, holidays and three years of training data. On the same winter:
+
+| Hourly model | Error, all hours | Error, storm hours |
+|---|---|---|
+| Improved, using the weather that happened | 3.4% | 3.8% |
+| Improved, using a simulated weather forecast | 4.0% | 4.6% |
+| Repeat yesterday's demand | 6.2% | 6.4% |
+
+The biggest remaining weakness is heavy snow, where both improved models do no better than repeating yesterday, and do worse when the weather is itself a forecast. [`docs/MODEL_DECISIONS.md`](docs/MODEL_DECISIONS.md) gives the reason for each choice, the daily model's results and the limits.
 
 ## What was wrong
 
@@ -46,10 +58,16 @@ The first run downloads about 40 MB. To run the tests: `python -m pytest`.
 | 2. Label storm hours | `pipeline/build_storms.py` | `data/ma_storm_windows.csv`, `data/ma_demand_with_storms.csv` |
 | 3. Fit and test the storm model | `models/bayesian_storm_model.R` | `data/ma_test_predictions.csv`, `results/`, `plots/` |
 | 4. Check the choice of storm types | `checks/storm_types_check.py` | `results/storm_types_check.csv` |
+| 5. Fit and score the improved models | `models/run_improved_models.py` | `results/improved_models/` |
+| 6. Prepare chart data | `charts/prepare_data.py` | `tableau/data/` |
+| 7. Draw charts | `charts/make_charts.py` | `plots/01` to `plots/06` |
+| 8. Build the Tableau workbook | `tableau/build_workbook.py` | `tableau/ma_storm_demand.twbx` |
+
+[`docs/CHARTS.md`](docs/CHARTS.md) explains what each chart shows, why it was designed that way, and what it corrects.
 
 ## Limits
 
-- The test covers one winter.
+- The final test covers one winter. The improved models were also scored on two earlier winters, but those were used to choose them.
 - Storm details come from NOAA's reports, written after each storm. A live forecast would need weather forecasts instead, so storm-hour accuracy here is a best case.
 - The original script that labelled storms was not saved. The labelling here is a documented rebuild, so storm-hour counts differ from the original's.
 
